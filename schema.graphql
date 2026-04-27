@@ -1,0 +1,1203 @@
+type AccountERC20Tracker_AccountSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  account: String!
+}
+
+type AccountERC20Tracker_AssetAdded {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  asset: String!
+}
+
+type AccountERC20Tracker_AssetRemoved {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  asset: String!
+}
+
+type AccountERC20TrackerFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type AccountERC20TrackerFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+  shares: String!
+}
+
+type CFRMgmtFeeTracker_RateSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  rate: BigInt!
+}
+
+type CFRMgmtFeeTracker_Settled {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  valueDue: BigInt!
+}
+
+type CFRMgmtFeeTrackerFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type CFRMgmtFeeTrackerFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+  shares: String!
+}
+
+type CFRPerfFeeTracker_HighWaterMarkAdjusted {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  highWaterMark: BigInt!
+  timestamp: BigInt!
+}
+
+type CFRPerfFeeTracker_HighWaterMarkUpdated {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  highWaterMark: BigInt!
+}
+
+type CFRPerfFeeTracker_HurdleRateSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  hurdleRate: BigInt!
+}
+
+type CFRPerfFeeTracker_RateSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  rate: BigInt!
+}
+
+type CFRPerfFeeTracker_Settled {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  valueDue: BigInt!
+}
+
+type CFRPerfFeeTrackerFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type CFRPerfFeeTrackerFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+  shares: String!
+}
+
+type CreWorkflowConsumer_AllowedWorkflowIdSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  allowedWorkflowId: String!
+}
+
+type CreWorkflowConsumer_AllowedWorkflowNameSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  allowedWorkflowName: String!
+}
+
+type CreWorkflowConsumer_LimitedAccessLimitedCallForwarderSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  limitedAccessLimitedCallForwarder: String!
+}
+
+type CreWorkflowConsumerFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type CreWorkflowConsumerFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+  shares: String!
+}
+
+type ERC7540LikeDepositQueue_AllowedControllerAdded {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  controller: String!
+}
+
+type ERC7540LikeDepositQueue_AllowedControllerRemoved {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  controller: String!
+}
+
+type ERC7540LikeDepositQueue_AssetSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  asset: String!
+}
+
+type ERC7540LikeDepositQueue_Deposit {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  sender: String!
+  owner: String!
+  assets: BigInt!
+  shares: BigInt!
+}
+
+type ERC7540LikeDepositQueue_DepositControllerExternalAllowlistSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  allowlist: String!
+}
+
+type ERC7540LikeDepositQueue_DepositMinRequestDurationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  minRequestDuration: BigInt!
+}
+
+type ERC7540LikeDepositQueue_DepositRequest {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  controller: String!
+  owner: String!
+  requestId: BigInt!
+  sender: String!
+  assets: BigInt!
+}
+
+type ERC7540LikeDepositQueue_DepositRequestCanceled {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  requestId: BigInt!
+}
+
+type ERC7540LikeDepositQueue_DepositRequestExecuted {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  requestId: BigInt!
+  sharesAmount: BigInt!
+}
+
+type ERC7540LikeDepositQueue_DepositRequestReferred {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  requestId: BigInt!
+  referrer: String!
+}
+
+type ERC7540LikeDepositQueue_DepositRestrictionSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  restriction: BigInt!
+}
+
+type ERC7540LikeDepositQueueFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type ERC7540LikeDepositQueueFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+  shares: String!
+}
+
+type ERC7540LikeRedeemQueue_AssetSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  asset: String!
+}
+
+type ERC7540LikeRedeemQueue_RedeemMinRequestDurationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  minRequestDuration: BigInt!
+}
+
+type ERC7540LikeRedeemQueue_RedeemRequest {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  controller: String!
+  owner: String!
+  requestId: BigInt!
+  sender: String!
+  shares: BigInt!
+}
+
+type ERC7540LikeRedeemQueue_RedeemRequestCanceled {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  requestId: BigInt!
+}
+
+type ERC7540LikeRedeemQueue_RedeemRequestExecuted {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  requestId: BigInt!
+  assetAmount: BigInt!
+}
+
+type ERC7540LikeRedeemQueue_Withdraw {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  sender: String!
+  receiver: String!
+  owner: String!
+  assets: BigInt!
+  shares: BigInt!
+}
+
+type ERC7540LikeRedeemQueueFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type ERC7540LikeRedeemQueueFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+  shares: String!
+}
+
+type FeeHandler_EntranceFeeSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  feeBps: BigInt!
+  recipient: String!
+}
+
+type FeeHandler_EntranceFeeSettled {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  recipient: String!
+  value: BigInt!
+}
+
+type FeeHandler_ExitFeeSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  feeBps: BigInt!
+  recipient: String!
+}
+
+type FeeHandler_ExitFeeSettled {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  recipient: String!
+  value: BigInt!
+}
+
+type FeeHandler_FeeAssetSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  asset: String!
+}
+
+type FeeHandler_FeesClaimed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  onBehalf: String!
+  value: BigInt!
+  feeAsset: String!
+  feeAssetAmount: BigInt!
+}
+
+type FeeHandler_ManagementFeeSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  managementFeeTracker: String!
+  recipient: String!
+}
+
+type FeeHandler_ManagementFeeSettled {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  recipient: String!
+  value: BigInt!
+}
+
+type FeeHandler_PerformanceFeeSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  performanceFeeTracker: String!
+  recipient: String!
+}
+
+type FeeHandler_PerformanceFeeSettled {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  recipient: String!
+  value: BigInt!
+}
+
+type FeeHandler_TotalValueOwedUpdated {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  value: BigInt!
+}
+
+type FeeHandler_UserValueOwedUpdated {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  user: String!
+  value: BigInt!
+}
+
+type FeeHandlerFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type FeeHandlerFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+  shares: String!
+}
+
+type Global_Initialized {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  version: BigInt!
+}
+
+type Global_OwnershipTransferStarted {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  previousOwner: String!
+  newOwner: String!
+}
+
+type Global_OwnershipTransferred {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  previousOwner: String!
+  newOwner: String!
+}
+
+type Global_Upgraded {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type LimitedAccessLimitedCallForwarder_CallAdded {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  target: String!
+  selector: String!
+}
+
+type LimitedAccessLimitedCallForwarder_CallExecuted {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  sender: String!
+  target: String!
+  data: String!
+  value: BigInt!
+}
+
+type LimitedAccessLimitedCallForwarder_CallRemoved {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  target: String!
+  selector: String!
+}
+
+type LimitedAccessLimitedCallForwarder_UserAdded {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  user: String!
+}
+
+type LimitedAccessLimitedCallForwarder_UserRemoved {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  user: String!
+}
+
+type LimitedAccessLimitedCallForwarderFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type LimitedAccessLimitedCallForwarderFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+  shares: String!
+}
+
+type LinearCreditDebtTracker_ItemAdded {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  param_id: BigInt!
+  totalValue: BigInt!
+  start: BigInt!
+  duration: BigInt!
+  description: String!
+}
+
+type LinearCreditDebtTracker_ItemRemoved {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  param_id: BigInt!
+}
+
+type LinearCreditDebtTracker_ItemTotalSettledUpdated {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  param_id: BigInt!
+  totalSettled: BigInt!
+}
+
+type LinearCreditDebtTrackerFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type LinearCreditDebtTrackerFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+  shares: String!
+}
+
+type Shares_AdminAdded {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  admin: String!
+}
+
+type Shares_AdminRemoved {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  admin: String!
+}
+
+type Shares_Approval {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  owner: String!
+  spender: String!
+  value: BigInt!
+}
+
+type Shares_AssetWithdrawn {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  caller: String!
+  asset: String!
+  to: String!
+  amount: BigInt!
+}
+
+type Shares_DepositHandlerAdded {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  depositHandler: String!
+}
+
+type Shares_DepositHandlerRemoved {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  depositHandler: String!
+}
+
+type Shares_FeeHandlerSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  feeHandler: String!
+}
+
+type Shares_Initialized {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  version: BigInt!
+}
+
+type Shares_OwnershipTransferStarted {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  previousOwner: String!
+  newOwner: String!
+}
+
+type Shares_OwnershipTransferred {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  previousOwner: String!
+  newOwner: String!
+}
+
+type Shares_RedeemHandlerAdded {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  redeemHandler: String!
+}
+
+type Shares_RedeemHandlerRemoved {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  redeemHandler: String!
+}
+
+type Shares_SharesTransferValidatorSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  validator: String!
+}
+
+type Shares_Transfer {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  from: String!
+  to: String!
+  value: BigInt!
+}
+
+type Shares_ValuationHandlerSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  valuationHandler: String!
+}
+
+type Shares_ValueAssetSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  valueAsset: String!
+}
+
+type SharesFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type SharesFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+}
+
+type SyncDepositHandler_AssetSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  asset: String!
+}
+
+type SyncDepositHandler_Deposit {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  depositor: String!
+  assetAmount: BigInt!
+  sharesAmount: BigInt!
+  referrer: String!
+}
+
+type SyncDepositHandler_DepositorAllowlistSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  list: String!
+}
+
+type SyncDepositHandler_Initialized {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  version: BigInt!
+}
+
+type SyncDepositHandler_MaxSharePriceStalenessSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  maxStaleness: BigInt!
+}
+
+type SyncDepositHandlerFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type SyncDepositHandlerFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+  shares: String!
+}
+
+type ValuationHandler_AssetRateSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  asset: String!
+  rate: BigInt!
+  expiry: BigInt!
+}
+
+type ValuationHandler_PositionTrackerAdded {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  positionTracker: String!
+}
+
+type ValuationHandler_PositionTrackerRemoved {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  positionTracker: String!
+}
+
+type ValuationHandler_ShareValueUpdated {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  netShareValue: BigInt!
+  trackedPositionsValue: BigInt!
+  untrackedPositionsValue: BigInt!
+  totalFeesOwed: BigInt!
+}
+
+type ValuationHandlerFactory_ImplementationSet {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  implementation: String!
+}
+
+type ValuationHandlerFactory_ProxyDeployed {
+  id: ID!
+  chainId: Int! @index
+  blockNumber: Int! @index
+  blockTimestamp: BigInt!
+  txHash: String! @index
+  logIndex: Int!
+  srcAddress: String! @index
+  proxy: String!
+  shares: String!
+}
