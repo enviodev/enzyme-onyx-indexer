@@ -1,6 +1,6 @@
-import { SyncDepositHandlerFactory } from "generated";
+import { indexer } from "envio";
 
-SyncDepositHandlerFactory.ImplementationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "SyncDepositHandlerFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.SyncDepositHandlerFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,11 +13,11 @@ SyncDepositHandlerFactory.ImplementationSet.handler(async ({ event, context }) =
   });
 });
 
-SyncDepositHandlerFactory.ProxyDeployed.contractRegister(({ event, context }) => {
-  context.addSyncDepositHandler(event.params.proxy);
+indexer.contractRegister({ contract: "SyncDepositHandlerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
+  context.chain.SyncDepositHandler.add(event.params.proxy);
 });
 
-SyncDepositHandlerFactory.ProxyDeployed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "SyncDepositHandlerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.SyncDepositHandlerFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

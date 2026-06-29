@@ -1,6 +1,6 @@
-import { FeeHandler } from "generated";
+import { indexer } from "envio";
 
-FeeHandler.EntranceFeeSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "EntranceFeeSet" }, async ({ event, context }) => {
   context.FeeHandler_EntranceFeeSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -14,7 +14,7 @@ FeeHandler.EntranceFeeSet.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandler.EntranceFeeSettled.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "EntranceFeeSettled" }, async ({ event, context }) => {
   context.FeeHandler_EntranceFeeSettled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -28,7 +28,7 @@ FeeHandler.EntranceFeeSettled.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandler.ExitFeeSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "ExitFeeSet" }, async ({ event, context }) => {
   context.FeeHandler_ExitFeeSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -42,7 +42,7 @@ FeeHandler.ExitFeeSet.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandler.ExitFeeSettled.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "ExitFeeSettled" }, async ({ event, context }) => {
   context.FeeHandler_ExitFeeSettled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -56,7 +56,7 @@ FeeHandler.ExitFeeSettled.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandler.FeeAssetSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "FeeAssetSet" }, async ({ event, context }) => {
   context.FeeHandler_FeeAssetSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -69,7 +69,7 @@ FeeHandler.FeeAssetSet.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandler.FeesClaimed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "FeesClaimed" }, async ({ event, context }) => {
   context.FeeHandler_FeesClaimed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -85,7 +85,7 @@ FeeHandler.FeesClaimed.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandler.ManagementFeeSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "ManagementFeeSet" }, async ({ event, context }) => {
   context.FeeHandler_ManagementFeeSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -99,7 +99,7 @@ FeeHandler.ManagementFeeSet.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandler.ManagementFeeSettled.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "ManagementFeeSettled" }, async ({ event, context }) => {
   context.FeeHandler_ManagementFeeSettled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -113,7 +113,7 @@ FeeHandler.ManagementFeeSettled.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandler.PerformanceFeeSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "PerformanceFeeSet" }, async ({ event, context }) => {
   context.FeeHandler_PerformanceFeeSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -127,7 +127,7 @@ FeeHandler.PerformanceFeeSet.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandler.PerformanceFeeSettled.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "PerformanceFeeSettled" }, async ({ event, context }) => {
   context.FeeHandler_PerformanceFeeSettled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -141,7 +141,7 @@ FeeHandler.PerformanceFeeSettled.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandler.TotalValueOwedUpdated.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "TotalValueOwedUpdated" }, async ({ event, context }) => {
   context.FeeHandler_TotalValueOwedUpdated.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -154,7 +154,7 @@ FeeHandler.TotalValueOwedUpdated.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandler.UserValueOwedUpdated.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandler", event: "UserValueOwedUpdated" }, async ({ event, context }) => {
   context.FeeHandler_UserValueOwedUpdated.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

@@ -1,6 +1,7 @@
 # yaml-language-server: $schema=./node_modules/envio/evm.schema.json
 name: enzyme-onyx-indexer
 description: Vanilla demo indexer for Enzyme Onyx contracts
+full_batch_size: 5000
 field_selection:
   transaction_fields:
     - hash

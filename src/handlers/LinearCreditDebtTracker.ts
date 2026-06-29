@@ -1,6 +1,6 @@
-import { LinearCreditDebtTracker } from "generated";
+import { indexer } from "envio";
 
-LinearCreditDebtTracker.ItemAdded.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LinearCreditDebtTracker", event: "ItemAdded" }, async ({ event, context }) => {
   context.LinearCreditDebtTracker_ItemAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -17,7 +17,7 @@ LinearCreditDebtTracker.ItemAdded.handler(async ({ event, context }) => {
   });
 });
 
-LinearCreditDebtTracker.ItemRemoved.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LinearCreditDebtTracker", event: "ItemRemoved" }, async ({ event, context }) => {
   context.LinearCreditDebtTracker_ItemRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -30,7 +30,7 @@ LinearCreditDebtTracker.ItemRemoved.handler(async ({ event, context }) => {
   });
 });
 
-LinearCreditDebtTracker.ItemTotalSettledUpdated.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LinearCreditDebtTracker", event: "ItemTotalSettledUpdated" }, async ({ event, context }) => {
   context.LinearCreditDebtTracker_ItemTotalSettledUpdated.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

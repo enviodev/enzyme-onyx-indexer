@@ -1,6 +1,6 @@
-import { AccountERC20Tracker } from "generated";
+import { indexer } from "envio";
 
-AccountERC20Tracker.AccountSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "AccountERC20Tracker", event: "AccountSet" }, async ({ event, context }) => {
   context.AccountERC20Tracker_AccountSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,7 +13,7 @@ AccountERC20Tracker.AccountSet.handler(async ({ event, context }) => {
   });
 });
 
-AccountERC20Tracker.AssetAdded.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "AccountERC20Tracker", event: "AssetAdded" }, async ({ event, context }) => {
   context.AccountERC20Tracker_AssetAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -26,7 +26,7 @@ AccountERC20Tracker.AssetAdded.handler(async ({ event, context }) => {
   });
 });
 
-AccountERC20Tracker.AssetRemoved.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "AccountERC20Tracker", event: "AssetRemoved" }, async ({ event, context }) => {
   context.AccountERC20Tracker_AssetRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

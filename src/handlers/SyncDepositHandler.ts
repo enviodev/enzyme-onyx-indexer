@@ -1,6 +1,6 @@
-import { SyncDepositHandler } from "generated";
+import { indexer } from "envio";
 
-SyncDepositHandler.AssetSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "SyncDepositHandler", event: "AssetSet" }, async ({ event, context }) => {
   context.SyncDepositHandler_AssetSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,7 +13,7 @@ SyncDepositHandler.AssetSet.handler(async ({ event, context }) => {
   });
 });
 
-SyncDepositHandler.Deposit.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "SyncDepositHandler", event: "Deposit" }, async ({ event, context }) => {
   context.SyncDepositHandler_Deposit.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -29,7 +29,7 @@ SyncDepositHandler.Deposit.handler(async ({ event, context }) => {
   });
 });
 
-SyncDepositHandler.DepositorAllowlistSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "SyncDepositHandler", event: "DepositorAllowlistSet" }, async ({ event, context }) => {
   context.SyncDepositHandler_DepositorAllowlistSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -42,7 +42,7 @@ SyncDepositHandler.DepositorAllowlistSet.handler(async ({ event, context }) => {
   });
 });
 
-SyncDepositHandler.Initialized.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "SyncDepositHandler", event: "Initialized" }, async ({ event, context }) => {
   context.SyncDepositHandler_Initialized.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -55,7 +55,7 @@ SyncDepositHandler.Initialized.handler(async ({ event, context }) => {
   });
 });
 
-SyncDepositHandler.MaxSharePriceStalenessSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "SyncDepositHandler", event: "MaxSharePriceStalenessSet" }, async ({ event, context }) => {
   context.SyncDepositHandler_MaxSharePriceStalenessSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

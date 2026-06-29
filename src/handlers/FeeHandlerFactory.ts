@@ -1,6 +1,6 @@
-import { FeeHandlerFactory } from "generated";
+import { indexer } from "envio";
 
-FeeHandlerFactory.ImplementationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandlerFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.FeeHandlerFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,11 +13,11 @@ FeeHandlerFactory.ImplementationSet.handler(async ({ event, context }) => {
   });
 });
 
-FeeHandlerFactory.ProxyDeployed.contractRegister(({ event, context }) => {
-  context.addFeeHandler(event.params.proxy);
+indexer.contractRegister({ contract: "FeeHandlerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
+  context.chain.FeeHandler.add(event.params.proxy);
 });
 
-FeeHandlerFactory.ProxyDeployed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "FeeHandlerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.FeeHandlerFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

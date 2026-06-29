@@ -1,6 +1,6 @@
-import { LimitedAccessLimitedCallForwarder } from "generated";
+import { indexer } from "envio";
 
-LimitedAccessLimitedCallForwarder.CallAdded.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "CallAdded" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarder_CallAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -14,7 +14,7 @@ LimitedAccessLimitedCallForwarder.CallAdded.handler(async ({ event, context }) =
   });
 });
 
-LimitedAccessLimitedCallForwarder.CallExecuted.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "CallExecuted" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarder_CallExecuted.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -30,7 +30,7 @@ LimitedAccessLimitedCallForwarder.CallExecuted.handler(async ({ event, context }
   });
 });
 
-LimitedAccessLimitedCallForwarder.CallRemoved.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "CallRemoved" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarder_CallRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -44,7 +44,7 @@ LimitedAccessLimitedCallForwarder.CallRemoved.handler(async ({ event, context })
   });
 });
 
-LimitedAccessLimitedCallForwarder.UserAdded.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "UserAdded" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarder_UserAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -57,7 +57,7 @@ LimitedAccessLimitedCallForwarder.UserAdded.handler(async ({ event, context }) =
   });
 });
 
-LimitedAccessLimitedCallForwarder.UserRemoved.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "UserRemoved" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarder_UserRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

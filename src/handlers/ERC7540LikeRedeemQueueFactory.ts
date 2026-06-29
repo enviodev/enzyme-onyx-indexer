@@ -1,6 +1,6 @@
-import { ERC7540LikeRedeemQueueFactory } from "generated";
+import { indexer } from "envio";
 
-ERC7540LikeRedeemQueueFactory.ImplementationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeRedeemQueueFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.ERC7540LikeRedeemQueueFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,11 +13,11 @@ ERC7540LikeRedeemQueueFactory.ImplementationSet.handler(async ({ event, context 
   });
 });
 
-ERC7540LikeRedeemQueueFactory.ProxyDeployed.contractRegister(({ event, context }) => {
-  context.addERC7540LikeRedeemQueue(event.params.proxy);
+indexer.contractRegister({ contract: "ERC7540LikeRedeemQueueFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
+  context.chain.ERC7540LikeRedeemQueue.add(event.params.proxy);
 });
 
-ERC7540LikeRedeemQueueFactory.ProxyDeployed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeRedeemQueueFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.ERC7540LikeRedeemQueueFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

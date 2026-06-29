@@ -1,6 +1,6 @@
-import { Shares } from "generated";
+import { indexer } from "envio";
 
-Shares.AdminAdded.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "AdminAdded" }, async ({ event, context }) => {
   context.Shares_AdminAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,7 +13,7 @@ Shares.AdminAdded.handler(async ({ event, context }) => {
   });
 });
 
-Shares.AdminRemoved.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "AdminRemoved" }, async ({ event, context }) => {
   context.Shares_AdminRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -26,7 +26,7 @@ Shares.AdminRemoved.handler(async ({ event, context }) => {
   });
 });
 
-Shares.Approval.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "Approval" }, async ({ event, context }) => {
   context.Shares_Approval.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -41,7 +41,7 @@ Shares.Approval.handler(async ({ event, context }) => {
   });
 });
 
-Shares.AssetWithdrawn.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "AssetWithdrawn" }, async ({ event, context }) => {
   context.Shares_AssetWithdrawn.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -57,7 +57,7 @@ Shares.AssetWithdrawn.handler(async ({ event, context }) => {
   });
 });
 
-Shares.DepositHandlerAdded.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "DepositHandlerAdded" }, async ({ event, context }) => {
   context.Shares_DepositHandlerAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -70,7 +70,7 @@ Shares.DepositHandlerAdded.handler(async ({ event, context }) => {
   });
 });
 
-Shares.DepositHandlerRemoved.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "DepositHandlerRemoved" }, async ({ event, context }) => {
   context.Shares_DepositHandlerRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -83,7 +83,7 @@ Shares.DepositHandlerRemoved.handler(async ({ event, context }) => {
   });
 });
 
-Shares.FeeHandlerSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "FeeHandlerSet" }, async ({ event, context }) => {
   context.Shares_FeeHandlerSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -96,7 +96,7 @@ Shares.FeeHandlerSet.handler(async ({ event, context }) => {
   });
 });
 
-Shares.Initialized.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "Initialized" }, async ({ event, context }) => {
   context.Shares_Initialized.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -109,7 +109,7 @@ Shares.Initialized.handler(async ({ event, context }) => {
   });
 });
 
-Shares.OwnershipTransferStarted.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "OwnershipTransferStarted" }, async ({ event, context }) => {
   context.Shares_OwnershipTransferStarted.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -123,7 +123,7 @@ Shares.OwnershipTransferStarted.handler(async ({ event, context }) => {
   });
 });
 
-Shares.OwnershipTransferred.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "OwnershipTransferred" }, async ({ event, context }) => {
   context.Shares_OwnershipTransferred.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -137,7 +137,7 @@ Shares.OwnershipTransferred.handler(async ({ event, context }) => {
   });
 });
 
-Shares.RedeemHandlerAdded.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "RedeemHandlerAdded" }, async ({ event, context }) => {
   context.Shares_RedeemHandlerAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -150,7 +150,7 @@ Shares.RedeemHandlerAdded.handler(async ({ event, context }) => {
   });
 });
 
-Shares.RedeemHandlerRemoved.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "RedeemHandlerRemoved" }, async ({ event, context }) => {
   context.Shares_RedeemHandlerRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -163,7 +163,7 @@ Shares.RedeemHandlerRemoved.handler(async ({ event, context }) => {
   });
 });
 
-Shares.SharesTransferValidatorSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "SharesTransferValidatorSet" }, async ({ event, context }) => {
   context.Shares_SharesTransferValidatorSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -176,7 +176,7 @@ Shares.SharesTransferValidatorSet.handler(async ({ event, context }) => {
   });
 });
 
-Shares.Transfer.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "Transfer" }, async ({ event, context }) => {
   context.Shares_Transfer.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -191,7 +191,7 @@ Shares.Transfer.handler(async ({ event, context }) => {
   });
 });
 
-Shares.ValuationHandlerSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "ValuationHandlerSet" }, async ({ event, context }) => {
   context.Shares_ValuationHandlerSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -204,7 +204,7 @@ Shares.ValuationHandlerSet.handler(async ({ event, context }) => {
   });
 });
 
-Shares.ValueAssetSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "Shares", event: "ValueAssetSet" }, async ({ event, context }) => {
   context.Shares_ValueAssetSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

@@ -1,6 +1,6 @@
-import { ContinuousFlatRateManagementFeeTrackerFactory } from "generated";
+import { indexer } from "envio";
 
-ContinuousFlatRateManagementFeeTrackerFactory.ImplementationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ContinuousFlatRateManagementFeeTrackerFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.CFRMgmtFeeTrackerFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,11 +13,11 @@ ContinuousFlatRateManagementFeeTrackerFactory.ImplementationSet.handler(async ({
   });
 });
 
-ContinuousFlatRateManagementFeeTrackerFactory.ProxyDeployed.contractRegister(({ event, context }) => {
-  context.addContinuousFlatRateManagementFeeTracker(event.params.proxy);
+indexer.contractRegister({ contract: "ContinuousFlatRateManagementFeeTrackerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
+  context.chain.ContinuousFlatRateManagementFeeTracker.add(event.params.proxy);
 });
 
-ContinuousFlatRateManagementFeeTrackerFactory.ProxyDeployed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ContinuousFlatRateManagementFeeTrackerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.CFRMgmtFeeTrackerFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

@@ -1,6 +1,6 @@
-import { LimitedAccessLimitedCallForwarderFactory } from "generated";
+import { indexer } from "envio";
 
-LimitedAccessLimitedCallForwarderFactory.ImplementationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarderFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarderFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,11 +13,11 @@ LimitedAccessLimitedCallForwarderFactory.ImplementationSet.handler(async ({ even
   });
 });
 
-LimitedAccessLimitedCallForwarderFactory.ProxyDeployed.contractRegister(({ event, context }) => {
-  context.addLimitedAccessLimitedCallForwarder(event.params.proxy);
+indexer.contractRegister({ contract: "LimitedAccessLimitedCallForwarderFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
+  context.chain.LimitedAccessLimitedCallForwarder.add(event.params.proxy);
 });
 
-LimitedAccessLimitedCallForwarderFactory.ProxyDeployed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarderFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarderFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

@@ -1,6 +1,6 @@
-import { ValuationHandlerFactory } from "generated";
+import { indexer } from "envio";
 
-ValuationHandlerFactory.ImplementationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ValuationHandlerFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.ValuationHandlerFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,11 +13,11 @@ ValuationHandlerFactory.ImplementationSet.handler(async ({ event, context }) => 
   });
 });
 
-ValuationHandlerFactory.ProxyDeployed.contractRegister(({ event, context }) => {
-  context.addValuationHandler(event.params.proxy);
+indexer.contractRegister({ contract: "ValuationHandlerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
+  context.chain.ValuationHandler.add(event.params.proxy);
 });
 
-ValuationHandlerFactory.ProxyDeployed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ValuationHandlerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.ValuationHandlerFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

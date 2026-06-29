@@ -1,6 +1,6 @@
-import { ContinuousFlatRateManagementFeeTracker } from "generated";
+import { indexer } from "envio";
 
-ContinuousFlatRateManagementFeeTracker.RateSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ContinuousFlatRateManagementFeeTracker", event: "RateSet" }, async ({ event, context }) => {
   context.CFRMgmtFeeTracker_RateSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,7 +13,7 @@ ContinuousFlatRateManagementFeeTracker.RateSet.handler(async ({ event, context }
   });
 });
 
-ContinuousFlatRateManagementFeeTracker.Settled.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ContinuousFlatRateManagementFeeTracker", event: "Settled" }, async ({ event, context }) => {
   context.CFRMgmtFeeTracker_Settled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

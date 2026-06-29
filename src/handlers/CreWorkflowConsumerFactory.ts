@@ -1,6 +1,6 @@
-import { CreWorkflowConsumerFactory } from "generated";
+import { indexer } from "envio";
 
-CreWorkflowConsumerFactory.ImplementationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "CreWorkflowConsumerFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.CreWorkflowConsumerFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,11 +13,11 @@ CreWorkflowConsumerFactory.ImplementationSet.handler(async ({ event, context }) 
   });
 });
 
-CreWorkflowConsumerFactory.ProxyDeployed.contractRegister(({ event, context }) => {
-  context.addCreWorkflowConsumer(event.params.proxy);
+indexer.contractRegister({ contract: "CreWorkflowConsumerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
+  context.chain.CreWorkflowConsumer.add(event.params.proxy);
 });
 
-CreWorkflowConsumerFactory.ProxyDeployed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "CreWorkflowConsumerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.CreWorkflowConsumerFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

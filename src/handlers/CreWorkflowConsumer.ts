@@ -1,6 +1,6 @@
-import { CreWorkflowConsumer } from "generated";
+import { indexer } from "envio";
 
-CreWorkflowConsumer.AllowedWorkflowIdSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "CreWorkflowConsumer", event: "AllowedWorkflowIdSet" }, async ({ event, context }) => {
   context.CreWorkflowConsumer_AllowedWorkflowIdSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,7 +13,7 @@ CreWorkflowConsumer.AllowedWorkflowIdSet.handler(async ({ event, context }) => {
   });
 });
 
-CreWorkflowConsumer.AllowedWorkflowNameSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "CreWorkflowConsumer", event: "AllowedWorkflowNameSet" }, async ({ event, context }) => {
   context.CreWorkflowConsumer_AllowedWorkflowNameSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -26,7 +26,7 @@ CreWorkflowConsumer.AllowedWorkflowNameSet.handler(async ({ event, context }) =>
   });
 });
 
-CreWorkflowConsumer.LimitedAccessLimitedCallForwarderSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "CreWorkflowConsumer", event: "LimitedAccessLimitedCallForwarderSet" }, async ({ event, context }) => {
   context.CreWorkflowConsumer_LimitedAccessLimitedCallForwarderSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

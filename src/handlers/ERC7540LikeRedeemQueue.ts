@@ -1,6 +1,6 @@
-import { ERC7540LikeRedeemQueue } from "generated";
+import { indexer } from "envio";
 
-ERC7540LikeRedeemQueue.AssetSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeRedeemQueue", event: "AssetSet" }, async ({ event, context }) => {
   context.ERC7540LikeRedeemQueue_AssetSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,7 +13,7 @@ ERC7540LikeRedeemQueue.AssetSet.handler(async ({ event, context }) => {
   });
 });
 
-ERC7540LikeRedeemQueue.RedeemMinRequestDurationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeRedeemQueue", event: "RedeemMinRequestDurationSet" }, async ({ event, context }) => {
   context.ERC7540LikeRedeemQueue_RedeemMinRequestDurationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -26,7 +26,7 @@ ERC7540LikeRedeemQueue.RedeemMinRequestDurationSet.handler(async ({ event, conte
   });
 });
 
-ERC7540LikeRedeemQueue.RedeemRequest.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeRedeemQueue", event: "RedeemRequest" }, async ({ event, context }) => {
   context.ERC7540LikeRedeemQueue_RedeemRequest.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -43,7 +43,7 @@ ERC7540LikeRedeemQueue.RedeemRequest.handler(async ({ event, context }) => {
   });
 });
 
-ERC7540LikeRedeemQueue.RedeemRequestCanceled.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeRedeemQueue", event: "RedeemRequestCanceled" }, async ({ event, context }) => {
   context.ERC7540LikeRedeemQueue_RedeemRequestCanceled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -56,7 +56,7 @@ ERC7540LikeRedeemQueue.RedeemRequestCanceled.handler(async ({ event, context }) 
   });
 });
 
-ERC7540LikeRedeemQueue.RedeemRequestExecuted.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeRedeemQueue", event: "RedeemRequestExecuted" }, async ({ event, context }) => {
   context.ERC7540LikeRedeemQueue_RedeemRequestExecuted.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -70,7 +70,7 @@ ERC7540LikeRedeemQueue.RedeemRequestExecuted.handler(async ({ event, context }) 
   });
 });
 
-ERC7540LikeRedeemQueue.Withdraw.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeRedeemQueue", event: "Withdraw" }, async ({ event, context }) => {
   context.ERC7540LikeRedeemQueue_Withdraw.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

@@ -1,6 +1,6 @@
-import { AccountERC20TrackerFactory } from "generated";
+import { indexer } from "envio";
 
-AccountERC20TrackerFactory.ImplementationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "AccountERC20TrackerFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.AccountERC20TrackerFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,11 +13,11 @@ AccountERC20TrackerFactory.ImplementationSet.handler(async ({ event, context }) 
   });
 });
 
-AccountERC20TrackerFactory.ProxyDeployed.contractRegister(({ event, context }) => {
-  context.addAccountERC20Tracker(event.params.proxy);
+indexer.contractRegister({ contract: "AccountERC20TrackerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
+  context.chain.AccountERC20Tracker.add(event.params.proxy);
 });
 
-AccountERC20TrackerFactory.ProxyDeployed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "AccountERC20TrackerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.AccountERC20TrackerFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

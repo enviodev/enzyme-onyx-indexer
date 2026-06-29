@@ -1,6 +1,6 @@
-import { LinearCreditDebtTrackerFactory } from "generated";
+import { indexer } from "envio";
 
-LinearCreditDebtTrackerFactory.ImplementationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LinearCreditDebtTrackerFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.LinearCreditDebtTrackerFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,11 +13,11 @@ LinearCreditDebtTrackerFactory.ImplementationSet.handler(async ({ event, context
   });
 });
 
-LinearCreditDebtTrackerFactory.ProxyDeployed.contractRegister(({ event, context }) => {
-  context.addLinearCreditDebtTracker(event.params.proxy);
+indexer.contractRegister({ contract: "LinearCreditDebtTrackerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
+  context.chain.LinearCreditDebtTracker.add(event.params.proxy);
 });
 
-LinearCreditDebtTrackerFactory.ProxyDeployed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "LinearCreditDebtTrackerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.LinearCreditDebtTrackerFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

@@ -1,6 +1,6 @@
-import { ERC7540LikeDepositQueue } from "generated";
+import { indexer } from "envio";
 
-ERC7540LikeDepositQueue.AllowedControllerAdded.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "AllowedControllerAdded" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_AllowedControllerAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,7 +13,7 @@ ERC7540LikeDepositQueue.AllowedControllerAdded.handler(async ({ event, context }
   });
 });
 
-ERC7540LikeDepositQueue.AllowedControllerRemoved.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "AllowedControllerRemoved" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_AllowedControllerRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -26,7 +26,7 @@ ERC7540LikeDepositQueue.AllowedControllerRemoved.handler(async ({ event, context
   });
 });
 
-ERC7540LikeDepositQueue.AssetSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "AssetSet" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_AssetSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -39,7 +39,7 @@ ERC7540LikeDepositQueue.AssetSet.handler(async ({ event, context }) => {
   });
 });
 
-ERC7540LikeDepositQueue.Deposit.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "Deposit" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_Deposit.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -55,7 +55,7 @@ ERC7540LikeDepositQueue.Deposit.handler(async ({ event, context }) => {
   });
 });
 
-ERC7540LikeDepositQueue.DepositControllerExternalAllowlistSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositControllerExternalAllowlistSet" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositControllerExternalAllowlistSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -68,7 +68,7 @@ ERC7540LikeDepositQueue.DepositControllerExternalAllowlistSet.handler(async ({ e
   });
 });
 
-ERC7540LikeDepositQueue.DepositMinRequestDurationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositMinRequestDurationSet" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositMinRequestDurationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -81,7 +81,7 @@ ERC7540LikeDepositQueue.DepositMinRequestDurationSet.handler(async ({ event, con
   });
 });
 
-ERC7540LikeDepositQueue.DepositRequest.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequest" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositRequest.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -98,7 +98,7 @@ ERC7540LikeDepositQueue.DepositRequest.handler(async ({ event, context }) => {
   });
 });
 
-ERC7540LikeDepositQueue.DepositRequestCanceled.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequestCanceled" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositRequestCanceled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -111,7 +111,7 @@ ERC7540LikeDepositQueue.DepositRequestCanceled.handler(async ({ event, context }
   });
 });
 
-ERC7540LikeDepositQueue.DepositRequestExecuted.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequestExecuted" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositRequestExecuted.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -125,7 +125,7 @@ ERC7540LikeDepositQueue.DepositRequestExecuted.handler(async ({ event, context }
   });
 });
 
-ERC7540LikeDepositQueue.DepositRequestReferred.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequestReferred" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositRequestReferred.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -139,7 +139,7 @@ ERC7540LikeDepositQueue.DepositRequestReferred.handler(async ({ event, context }
   });
 });
 
-ERC7540LikeDepositQueue.DepositRestrictionSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRestrictionSet" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositRestrictionSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

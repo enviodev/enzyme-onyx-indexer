@@ -1,6 +1,6 @@
-import { SharesFactory } from "generated";
+import { indexer } from "envio";
 
-SharesFactory.ImplementationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "SharesFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.SharesFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,11 +13,11 @@ SharesFactory.ImplementationSet.handler(async ({ event, context }) => {
   });
 });
 
-SharesFactory.ProxyDeployed.contractRegister(({ event, context }) => {
-  context.addShares(event.params.proxy);
+indexer.contractRegister({ contract: "SharesFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
+  context.chain.Shares.add(event.params.proxy);
 });
 
-SharesFactory.ProxyDeployed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "SharesFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.SharesFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

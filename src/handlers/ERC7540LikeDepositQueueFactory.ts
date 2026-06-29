@@ -1,6 +1,6 @@
-import { ERC7540LikeDepositQueueFactory } from "generated";
+import { indexer } from "envio";
 
-ERC7540LikeDepositQueueFactory.ImplementationSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueueFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueueFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -13,11 +13,11 @@ ERC7540LikeDepositQueueFactory.ImplementationSet.handler(async ({ event, context
   });
 });
 
-ERC7540LikeDepositQueueFactory.ProxyDeployed.contractRegister(({ event, context }) => {
-  context.addERC7540LikeDepositQueue(event.params.proxy);
+indexer.contractRegister({ contract: "ERC7540LikeDepositQueueFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
+  context.chain.ERC7540LikeDepositQueue.add(event.params.proxy);
 });
 
-ERC7540LikeDepositQueueFactory.ProxyDeployed.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ERC7540LikeDepositQueueFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueueFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,

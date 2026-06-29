@@ -1,6 +1,6 @@
-import { ValuationHandler } from "generated";
+import { indexer } from "envio";
 
-ValuationHandler.AssetRateSet.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ValuationHandler", event: "AssetRateSet" }, async ({ event, context }) => {
   context.ValuationHandler_AssetRateSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -15,7 +15,7 @@ ValuationHandler.AssetRateSet.handler(async ({ event, context }) => {
   });
 });
 
-ValuationHandler.PositionTrackerAdded.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ValuationHandler", event: "PositionTrackerAdded" }, async ({ event, context }) => {
   context.ValuationHandler_PositionTrackerAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -28,7 +28,7 @@ ValuationHandler.PositionTrackerAdded.handler(async ({ event, context }) => {
   });
 });
 
-ValuationHandler.PositionTrackerRemoved.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ValuationHandler", event: "PositionTrackerRemoved" }, async ({ event, context }) => {
   context.ValuationHandler_PositionTrackerRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
@@ -41,7 +41,7 @@ ValuationHandler.PositionTrackerRemoved.handler(async ({ event, context }) => {
   });
 });
 
-ValuationHandler.ShareValueUpdated.handler(async ({ event, context }) => {
+indexer.onEvent({ contract: "ValuationHandler", event: "ShareValueUpdated" }, async ({ event, context }) => {
   context.ValuationHandler_ShareValueUpdated.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
     chainId: event.chainId,
