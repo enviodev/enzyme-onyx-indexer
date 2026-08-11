@@ -3,7 +3,6 @@ import { indexer } from "envio";
 indexer.onEvent({ contract: "FeeHandler", event: "EntranceFeeSet" }, async ({ event, context }) => {
   context.FeeHandler_EntranceFeeSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -17,7 +16,6 @@ indexer.onEvent({ contract: "FeeHandler", event: "EntranceFeeSet" }, async ({ ev
 indexer.onEvent({ contract: "FeeHandler", event: "EntranceFeeSettled" }, async ({ event, context }) => {
   context.FeeHandler_EntranceFeeSettled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -31,7 +29,6 @@ indexer.onEvent({ contract: "FeeHandler", event: "EntranceFeeSettled" }, async (
 indexer.onEvent({ contract: "FeeHandler", event: "ExitFeeSet" }, async ({ event, context }) => {
   context.FeeHandler_ExitFeeSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -45,7 +42,6 @@ indexer.onEvent({ contract: "FeeHandler", event: "ExitFeeSet" }, async ({ event,
 indexer.onEvent({ contract: "FeeHandler", event: "ExitFeeSettled" }, async ({ event, context }) => {
   context.FeeHandler_ExitFeeSettled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -59,7 +55,6 @@ indexer.onEvent({ contract: "FeeHandler", event: "ExitFeeSettled" }, async ({ ev
 indexer.onEvent({ contract: "FeeHandler", event: "FeeAssetSet" }, async ({ event, context }) => {
   context.FeeHandler_FeeAssetSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -72,7 +67,6 @@ indexer.onEvent({ contract: "FeeHandler", event: "FeeAssetSet" }, async ({ event
 indexer.onEvent({ contract: "FeeHandler", event: "FeesClaimed" }, async ({ event, context }) => {
   context.FeeHandler_FeesClaimed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -88,7 +82,6 @@ indexer.onEvent({ contract: "FeeHandler", event: "FeesClaimed" }, async ({ event
 indexer.onEvent({ contract: "FeeHandler", event: "ManagementFeeSet" }, async ({ event, context }) => {
   context.FeeHandler_ManagementFeeSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -102,7 +95,6 @@ indexer.onEvent({ contract: "FeeHandler", event: "ManagementFeeSet" }, async ({ 
 indexer.onEvent({ contract: "FeeHandler", event: "ManagementFeeSettled" }, async ({ event, context }) => {
   context.FeeHandler_ManagementFeeSettled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -116,7 +108,6 @@ indexer.onEvent({ contract: "FeeHandler", event: "ManagementFeeSettled" }, async
 indexer.onEvent({ contract: "FeeHandler", event: "PerformanceFeeSet" }, async ({ event, context }) => {
   context.FeeHandler_PerformanceFeeSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -130,7 +121,6 @@ indexer.onEvent({ contract: "FeeHandler", event: "PerformanceFeeSet" }, async ({
 indexer.onEvent({ contract: "FeeHandler", event: "PerformanceFeeSettled" }, async ({ event, context }) => {
   context.FeeHandler_PerformanceFeeSettled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -144,7 +134,6 @@ indexer.onEvent({ contract: "FeeHandler", event: "PerformanceFeeSettled" }, asyn
 indexer.onEvent({ contract: "FeeHandler", event: "TotalValueOwedUpdated" }, async ({ event, context }) => {
   context.FeeHandler_TotalValueOwedUpdated.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -157,7 +146,6 @@ indexer.onEvent({ contract: "FeeHandler", event: "TotalValueOwedUpdated" }, asyn
 indexer.onEvent({ contract: "FeeHandler", event: "UserValueOwedUpdated" }, async ({ event, context }) => {
   context.FeeHandler_UserValueOwedUpdated.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,

@@ -3,7 +3,6 @@ import { indexer } from "envio";
 indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "CallAdded" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarder_CallAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -17,7 +16,6 @@ indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "CallAdd
 indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "CallExecuted" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarder_CallExecuted.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -33,7 +31,6 @@ indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "CallExe
 indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "CallRemoved" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarder_CallRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -47,7 +44,6 @@ indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "CallRem
 indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "UserAdded" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarder_UserAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -60,7 +56,6 @@ indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "UserAdd
 indexer.onEvent({ contract: "LimitedAccessLimitedCallForwarder", event: "UserRemoved" }, async ({ event, context }) => {
   context.LimitedAccessLimitedCallForwarder_UserRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,

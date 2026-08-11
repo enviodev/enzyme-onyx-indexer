@@ -1,6 +1,5 @@
 type AccountERC20Tracker_AccountSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -11,7 +10,6 @@ type AccountERC20Tracker_AccountSet {
 
 type AccountERC20Tracker_AssetAdded {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -22,7 +20,6 @@ type AccountERC20Tracker_AssetAdded {
 
 type AccountERC20Tracker_AssetRemoved {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -33,7 +30,6 @@ type AccountERC20Tracker_AssetRemoved {
 
 type AccountERC20TrackerFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -44,7 +40,6 @@ type AccountERC20TrackerFactory_ImplementationSet {
 
 type AccountERC20TrackerFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -56,7 +51,6 @@ type AccountERC20TrackerFactory_ProxyDeployed {
 
 type CFRMgmtFeeTracker_RateSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -67,7 +61,6 @@ type CFRMgmtFeeTracker_RateSet {
 
 type CFRMgmtFeeTracker_Settled {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -78,7 +71,6 @@ type CFRMgmtFeeTracker_Settled {
 
 type CFRMgmtFeeTrackerFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -89,7 +81,6 @@ type CFRMgmtFeeTrackerFactory_ImplementationSet {
 
 type CFRMgmtFeeTrackerFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -101,7 +92,6 @@ type CFRMgmtFeeTrackerFactory_ProxyDeployed {
 
 type CFRPerfFeeTracker_HighWaterMarkAdjusted {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -113,7 +103,6 @@ type CFRPerfFeeTracker_HighWaterMarkAdjusted {
 
 type CFRPerfFeeTracker_HighWaterMarkUpdated {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -124,7 +113,6 @@ type CFRPerfFeeTracker_HighWaterMarkUpdated {
 
 type CFRPerfFeeTracker_HurdleRateSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -135,7 +123,6 @@ type CFRPerfFeeTracker_HurdleRateSet {
 
 type CFRPerfFeeTracker_RateSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -146,7 +133,6 @@ type CFRPerfFeeTracker_RateSet {
 
 type CFRPerfFeeTracker_Settled {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -157,7 +143,6 @@ type CFRPerfFeeTracker_Settled {
 
 type CFRPerfFeeTrackerFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -168,7 +153,6 @@ type CFRPerfFeeTrackerFactory_ImplementationSet {
 
 type CFRPerfFeeTrackerFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -180,7 +164,6 @@ type CFRPerfFeeTrackerFactory_ProxyDeployed {
 
 type CreWorkflowConsumer_AllowedWorkflowIdSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -191,7 +174,6 @@ type CreWorkflowConsumer_AllowedWorkflowIdSet {
 
 type CreWorkflowConsumer_AllowedWorkflowNameSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -202,7 +184,6 @@ type CreWorkflowConsumer_AllowedWorkflowNameSet {
 
 type CreWorkflowConsumer_LimitedAccessLimitedCallForwarderSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -213,7 +194,6 @@ type CreWorkflowConsumer_LimitedAccessLimitedCallForwarderSet {
 
 type CreWorkflowConsumerFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -224,7 +204,6 @@ type CreWorkflowConsumerFactory_ImplementationSet {
 
 type CreWorkflowConsumerFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -236,7 +215,6 @@ type CreWorkflowConsumerFactory_ProxyDeployed {
 
 type ERC7540LikeDepositQueue_AllowedControllerAdded {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -247,7 +225,6 @@ type ERC7540LikeDepositQueue_AllowedControllerAdded {
 
 type ERC7540LikeDepositQueue_AllowedControllerRemoved {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -258,7 +235,6 @@ type ERC7540LikeDepositQueue_AllowedControllerRemoved {
 
 type ERC7540LikeDepositQueue_AssetSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -269,7 +245,6 @@ type ERC7540LikeDepositQueue_AssetSet {
 
 type ERC7540LikeDepositQueue_Deposit {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -283,7 +258,6 @@ type ERC7540LikeDepositQueue_Deposit {
 
 type ERC7540LikeDepositQueue_DepositControllerExternalAllowlistSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -294,7 +268,6 @@ type ERC7540LikeDepositQueue_DepositControllerExternalAllowlistSet {
 
 type ERC7540LikeDepositQueue_DepositMinRequestDurationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -305,7 +278,6 @@ type ERC7540LikeDepositQueue_DepositMinRequestDurationSet {
 
 type ERC7540LikeDepositQueue_DepositRequest {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -320,7 +292,6 @@ type ERC7540LikeDepositQueue_DepositRequest {
 
 type ERC7540LikeDepositQueue_DepositRequestCanceled {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -331,7 +302,6 @@ type ERC7540LikeDepositQueue_DepositRequestCanceled {
 
 type ERC7540LikeDepositQueue_DepositRequestExecuted {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -343,7 +313,6 @@ type ERC7540LikeDepositQueue_DepositRequestExecuted {
 
 type ERC7540LikeDepositQueue_DepositRequestReferred {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -355,7 +324,6 @@ type ERC7540LikeDepositQueue_DepositRequestReferred {
 
 type ERC7540LikeDepositQueue_DepositRestrictionSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -366,7 +334,6 @@ type ERC7540LikeDepositQueue_DepositRestrictionSet {
 
 type ERC7540LikeDepositQueueFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -377,7 +344,6 @@ type ERC7540LikeDepositQueueFactory_ImplementationSet {
 
 type ERC7540LikeDepositQueueFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -389,7 +355,6 @@ type ERC7540LikeDepositQueueFactory_ProxyDeployed {
 
 type ERC7540LikeRedeemQueue_AssetSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -400,7 +365,6 @@ type ERC7540LikeRedeemQueue_AssetSet {
 
 type ERC7540LikeRedeemQueue_RedeemMinRequestDurationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -411,7 +375,6 @@ type ERC7540LikeRedeemQueue_RedeemMinRequestDurationSet {
 
 type ERC7540LikeRedeemQueue_RedeemRequest {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -426,7 +389,6 @@ type ERC7540LikeRedeemQueue_RedeemRequest {
 
 type ERC7540LikeRedeemQueue_RedeemRequestCanceled {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -437,7 +399,6 @@ type ERC7540LikeRedeemQueue_RedeemRequestCanceled {
 
 type ERC7540LikeRedeemQueue_RedeemRequestExecuted {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -449,7 +410,6 @@ type ERC7540LikeRedeemQueue_RedeemRequestExecuted {
 
 type ERC7540LikeRedeemQueue_Withdraw {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -464,7 +424,6 @@ type ERC7540LikeRedeemQueue_Withdraw {
 
 type ERC7540LikeRedeemQueueFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -475,7 +434,6 @@ type ERC7540LikeRedeemQueueFactory_ImplementationSet {
 
 type ERC7540LikeRedeemQueueFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -487,7 +445,6 @@ type ERC7540LikeRedeemQueueFactory_ProxyDeployed {
 
 type FeeHandler_EntranceFeeSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -499,7 +456,6 @@ type FeeHandler_EntranceFeeSet {
 
 type FeeHandler_EntranceFeeSettled {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -511,7 +467,6 @@ type FeeHandler_EntranceFeeSettled {
 
 type FeeHandler_ExitFeeSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -523,7 +478,6 @@ type FeeHandler_ExitFeeSet {
 
 type FeeHandler_ExitFeeSettled {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -535,7 +489,6 @@ type FeeHandler_ExitFeeSettled {
 
 type FeeHandler_FeeAssetSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -546,7 +499,6 @@ type FeeHandler_FeeAssetSet {
 
 type FeeHandler_FeesClaimed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -560,7 +512,6 @@ type FeeHandler_FeesClaimed {
 
 type FeeHandler_ManagementFeeSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -572,7 +523,6 @@ type FeeHandler_ManagementFeeSet {
 
 type FeeHandler_ManagementFeeSettled {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -584,7 +534,6 @@ type FeeHandler_ManagementFeeSettled {
 
 type FeeHandler_PerformanceFeeSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -596,7 +545,6 @@ type FeeHandler_PerformanceFeeSet {
 
 type FeeHandler_PerformanceFeeSettled {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -608,7 +556,6 @@ type FeeHandler_PerformanceFeeSettled {
 
 type FeeHandler_TotalValueOwedUpdated {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -619,7 +566,6 @@ type FeeHandler_TotalValueOwedUpdated {
 
 type FeeHandler_UserValueOwedUpdated {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -631,7 +577,6 @@ type FeeHandler_UserValueOwedUpdated {
 
 type FeeHandlerFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -642,7 +587,6 @@ type FeeHandlerFactory_ImplementationSet {
 
 type FeeHandlerFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -654,7 +598,6 @@ type FeeHandlerFactory_ProxyDeployed {
 
 type Global_Initialized {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -665,7 +608,6 @@ type Global_Initialized {
 
 type Global_OwnershipTransferStarted {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -677,7 +619,6 @@ type Global_OwnershipTransferStarted {
 
 type Global_OwnershipTransferred {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -689,7 +630,6 @@ type Global_OwnershipTransferred {
 
 type Global_Upgraded {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -700,7 +640,6 @@ type Global_Upgraded {
 
 type LimitedAccessLimitedCallForwarder_CallAdded {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -712,7 +651,6 @@ type LimitedAccessLimitedCallForwarder_CallAdded {
 
 type LimitedAccessLimitedCallForwarder_CallExecuted {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -726,7 +664,6 @@ type LimitedAccessLimitedCallForwarder_CallExecuted {
 
 type LimitedAccessLimitedCallForwarder_CallRemoved {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -738,7 +675,6 @@ type LimitedAccessLimitedCallForwarder_CallRemoved {
 
 type LimitedAccessLimitedCallForwarder_UserAdded {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -749,7 +685,6 @@ type LimitedAccessLimitedCallForwarder_UserAdded {
 
 type LimitedAccessLimitedCallForwarder_UserRemoved {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -760,7 +695,6 @@ type LimitedAccessLimitedCallForwarder_UserRemoved {
 
 type LimitedAccessLimitedCallForwarderFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -771,7 +705,6 @@ type LimitedAccessLimitedCallForwarderFactory_ImplementationSet {
 
 type LimitedAccessLimitedCallForwarderFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -783,7 +716,6 @@ type LimitedAccessLimitedCallForwarderFactory_ProxyDeployed {
 
 type LinearCreditDebtTracker_ItemAdded {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -798,7 +730,6 @@ type LinearCreditDebtTracker_ItemAdded {
 
 type LinearCreditDebtTracker_ItemRemoved {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -809,7 +740,6 @@ type LinearCreditDebtTracker_ItemRemoved {
 
 type LinearCreditDebtTracker_ItemTotalSettledUpdated {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -821,7 +751,6 @@ type LinearCreditDebtTracker_ItemTotalSettledUpdated {
 
 type LinearCreditDebtTrackerFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -832,7 +761,6 @@ type LinearCreditDebtTrackerFactory_ImplementationSet {
 
 type LinearCreditDebtTrackerFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -844,7 +772,6 @@ type LinearCreditDebtTrackerFactory_ProxyDeployed {
 
 type Shares_AdminAdded {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -855,7 +782,6 @@ type Shares_AdminAdded {
 
 type Shares_AdminRemoved {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -866,7 +792,6 @@ type Shares_AdminRemoved {
 
 type Shares_Approval {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -879,7 +804,6 @@ type Shares_Approval {
 
 type Shares_AssetWithdrawn {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -893,7 +817,6 @@ type Shares_AssetWithdrawn {
 
 type Shares_DepositHandlerAdded {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -904,7 +827,6 @@ type Shares_DepositHandlerAdded {
 
 type Shares_DepositHandlerRemoved {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -915,7 +837,6 @@ type Shares_DepositHandlerRemoved {
 
 type Shares_FeeHandlerSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -926,7 +847,6 @@ type Shares_FeeHandlerSet {
 
 type Shares_Initialized {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -937,7 +857,6 @@ type Shares_Initialized {
 
 type Shares_OwnershipTransferStarted {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -949,7 +868,6 @@ type Shares_OwnershipTransferStarted {
 
 type Shares_OwnershipTransferred {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -961,7 +879,6 @@ type Shares_OwnershipTransferred {
 
 type Shares_RedeemHandlerAdded {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -972,7 +889,6 @@ type Shares_RedeemHandlerAdded {
 
 type Shares_RedeemHandlerRemoved {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -983,7 +899,6 @@ type Shares_RedeemHandlerRemoved {
 
 type Shares_SharesTransferValidatorSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -994,7 +909,6 @@ type Shares_SharesTransferValidatorSet {
 
 type Shares_Transfer {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1007,7 +921,6 @@ type Shares_Transfer {
 
 type Shares_ValuationHandlerSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1018,7 +931,6 @@ type Shares_ValuationHandlerSet {
 
 type Shares_ValueAssetSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1029,7 +941,6 @@ type Shares_ValueAssetSet {
 
 type SharesFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1040,7 +951,6 @@ type SharesFactory_ImplementationSet {
 
 type SharesFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1051,7 +961,6 @@ type SharesFactory_ProxyDeployed {
 
 type SyncDepositHandler_AssetSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1062,7 +971,6 @@ type SyncDepositHandler_AssetSet {
 
 type SyncDepositHandler_Deposit {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1076,7 +984,6 @@ type SyncDepositHandler_Deposit {
 
 type SyncDepositHandler_DepositorAllowlistSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1087,7 +994,6 @@ type SyncDepositHandler_DepositorAllowlistSet {
 
 type SyncDepositHandler_Initialized {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1098,7 +1004,6 @@ type SyncDepositHandler_Initialized {
 
 type SyncDepositHandler_MaxSharePriceStalenessSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1109,7 +1014,6 @@ type SyncDepositHandler_MaxSharePriceStalenessSet {
 
 type SyncDepositHandlerFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1120,7 +1024,6 @@ type SyncDepositHandlerFactory_ImplementationSet {
 
 type SyncDepositHandlerFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1132,7 +1035,6 @@ type SyncDepositHandlerFactory_ProxyDeployed {
 
 type ValuationHandler_AssetRateSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1145,7 +1047,6 @@ type ValuationHandler_AssetRateSet {
 
 type ValuationHandler_PositionTrackerAdded {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1156,7 +1057,6 @@ type ValuationHandler_PositionTrackerAdded {
 
 type ValuationHandler_PositionTrackerRemoved {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1167,7 +1067,6 @@ type ValuationHandler_PositionTrackerRemoved {
 
 type ValuationHandler_ShareValueUpdated {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1181,7 +1080,6 @@ type ValuationHandler_ShareValueUpdated {
 
 type ValuationHandlerFactory_ImplementationSet {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index
@@ -1192,7 +1090,6 @@ type ValuationHandlerFactory_ImplementationSet {
 
 type ValuationHandlerFactory_ProxyDeployed {
   id: ID!
-  chainId: Int! @index
   blockNumber: Int! @index
   blockTimestamp: BigInt!
   txHash: String! @index

@@ -3,7 +3,6 @@ import { indexer } from "envio";
 indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "AllowedControllerAdded" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_AllowedControllerAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -16,7 +15,6 @@ indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "AllowedController
 indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "AllowedControllerRemoved" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_AllowedControllerRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -29,7 +27,6 @@ indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "AllowedController
 indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "AssetSet" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_AssetSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -42,7 +39,6 @@ indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "AssetSet" }, asyn
 indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "Deposit" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_Deposit.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -58,7 +54,6 @@ indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "Deposit" }, async
 indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositControllerExternalAllowlistSet" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositControllerExternalAllowlistSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -71,7 +66,6 @@ indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositController
 indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositMinRequestDurationSet" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositMinRequestDurationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -84,7 +78,6 @@ indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositMinRequest
 indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequest" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositRequest.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -101,7 +94,6 @@ indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequest" }
 indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequestCanceled" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositRequestCanceled.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -114,7 +106,6 @@ indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequestCan
 indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequestExecuted" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositRequestExecuted.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -128,7 +119,6 @@ indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequestExe
 indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequestReferred" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositRequestReferred.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -142,7 +132,6 @@ indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRequestRef
 indexer.onEvent({ contract: "ERC7540LikeDepositQueue", event: "DepositRestrictionSet" }, async ({ event, context }) => {
   context.ERC7540LikeDepositQueue_DepositRestrictionSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,

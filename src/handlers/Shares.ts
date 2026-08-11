@@ -3,7 +3,6 @@ import { indexer } from "envio";
 indexer.onEvent({ contract: "Shares", event: "AdminAdded" }, async ({ event, context }) => {
   context.Shares_AdminAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -16,7 +15,6 @@ indexer.onEvent({ contract: "Shares", event: "AdminAdded" }, async ({ event, con
 indexer.onEvent({ contract: "Shares", event: "AdminRemoved" }, async ({ event, context }) => {
   context.Shares_AdminRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -29,7 +27,6 @@ indexer.onEvent({ contract: "Shares", event: "AdminRemoved" }, async ({ event, c
 indexer.onEvent({ contract: "Shares", event: "Approval" }, async ({ event, context }) => {
   context.Shares_Approval.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -44,7 +41,6 @@ indexer.onEvent({ contract: "Shares", event: "Approval" }, async ({ event, conte
 indexer.onEvent({ contract: "Shares", event: "AssetWithdrawn" }, async ({ event, context }) => {
   context.Shares_AssetWithdrawn.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -60,7 +56,6 @@ indexer.onEvent({ contract: "Shares", event: "AssetWithdrawn" }, async ({ event,
 indexer.onEvent({ contract: "Shares", event: "DepositHandlerAdded" }, async ({ event, context }) => {
   context.Shares_DepositHandlerAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -73,7 +68,6 @@ indexer.onEvent({ contract: "Shares", event: "DepositHandlerAdded" }, async ({ e
 indexer.onEvent({ contract: "Shares", event: "DepositHandlerRemoved" }, async ({ event, context }) => {
   context.Shares_DepositHandlerRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -86,7 +80,6 @@ indexer.onEvent({ contract: "Shares", event: "DepositHandlerRemoved" }, async ({
 indexer.onEvent({ contract: "Shares", event: "FeeHandlerSet" }, async ({ event, context }) => {
   context.Shares_FeeHandlerSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -99,7 +92,6 @@ indexer.onEvent({ contract: "Shares", event: "FeeHandlerSet" }, async ({ event, 
 indexer.onEvent({ contract: "Shares", event: "Initialized" }, async ({ event, context }) => {
   context.Shares_Initialized.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -112,7 +104,6 @@ indexer.onEvent({ contract: "Shares", event: "Initialized" }, async ({ event, co
 indexer.onEvent({ contract: "Shares", event: "OwnershipTransferStarted" }, async ({ event, context }) => {
   context.Shares_OwnershipTransferStarted.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -126,7 +117,6 @@ indexer.onEvent({ contract: "Shares", event: "OwnershipTransferStarted" }, async
 indexer.onEvent({ contract: "Shares", event: "OwnershipTransferred" }, async ({ event, context }) => {
   context.Shares_OwnershipTransferred.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -140,7 +130,6 @@ indexer.onEvent({ contract: "Shares", event: "OwnershipTransferred" }, async ({ 
 indexer.onEvent({ contract: "Shares", event: "RedeemHandlerAdded" }, async ({ event, context }) => {
   context.Shares_RedeemHandlerAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -153,7 +142,6 @@ indexer.onEvent({ contract: "Shares", event: "RedeemHandlerAdded" }, async ({ ev
 indexer.onEvent({ contract: "Shares", event: "RedeemHandlerRemoved" }, async ({ event, context }) => {
   context.Shares_RedeemHandlerRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -166,7 +154,6 @@ indexer.onEvent({ contract: "Shares", event: "RedeemHandlerRemoved" }, async ({ 
 indexer.onEvent({ contract: "Shares", event: "SharesTransferValidatorSet" }, async ({ event, context }) => {
   context.Shares_SharesTransferValidatorSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -179,7 +166,6 @@ indexer.onEvent({ contract: "Shares", event: "SharesTransferValidatorSet" }, asy
 indexer.onEvent({ contract: "Shares", event: "Transfer" }, async ({ event, context }) => {
   context.Shares_Transfer.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -194,7 +180,6 @@ indexer.onEvent({ contract: "Shares", event: "Transfer" }, async ({ event, conte
 indexer.onEvent({ contract: "Shares", event: "ValuationHandlerSet" }, async ({ event, context }) => {
   context.Shares_ValuationHandlerSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -207,7 +192,6 @@ indexer.onEvent({ contract: "Shares", event: "ValuationHandlerSet" }, async ({ e
 indexer.onEvent({ contract: "Shares", event: "ValueAssetSet" }, async ({ event, context }) => {
   context.Shares_ValueAssetSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,

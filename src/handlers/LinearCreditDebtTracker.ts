@@ -3,7 +3,6 @@ import { indexer } from "envio";
 indexer.onEvent({ contract: "LinearCreditDebtTracker", event: "ItemAdded" }, async ({ event, context }) => {
   context.LinearCreditDebtTracker_ItemAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -20,7 +19,6 @@ indexer.onEvent({ contract: "LinearCreditDebtTracker", event: "ItemAdded" }, asy
 indexer.onEvent({ contract: "LinearCreditDebtTracker", event: "ItemRemoved" }, async ({ event, context }) => {
   context.LinearCreditDebtTracker_ItemRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -33,7 +31,6 @@ indexer.onEvent({ contract: "LinearCreditDebtTracker", event: "ItemRemoved" }, a
 indexer.onEvent({ contract: "LinearCreditDebtTracker", event: "ItemTotalSettledUpdated" }, async ({ event, context }) => {
   context.LinearCreditDebtTracker_ItemTotalSettledUpdated.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,

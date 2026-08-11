@@ -3,7 +3,6 @@ import { indexer } from "envio";
 indexer.onEvent({ contract: "SharesFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.SharesFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -20,7 +19,6 @@ indexer.contractRegister({ contract: "SharesFactory", event: "ProxyDeployed" }, 
 indexer.onEvent({ contract: "SharesFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.SharesFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,

@@ -3,7 +3,6 @@ import { indexer } from "envio";
 indexer.onEvent({ contract: "ValuationHandler", event: "AssetRateSet" }, async ({ event, context }) => {
   context.ValuationHandler_AssetRateSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -18,7 +17,6 @@ indexer.onEvent({ contract: "ValuationHandler", event: "AssetRateSet" }, async (
 indexer.onEvent({ contract: "ValuationHandler", event: "PositionTrackerAdded" }, async ({ event, context }) => {
   context.ValuationHandler_PositionTrackerAdded.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -31,7 +29,6 @@ indexer.onEvent({ contract: "ValuationHandler", event: "PositionTrackerAdded" },
 indexer.onEvent({ contract: "ValuationHandler", event: "PositionTrackerRemoved" }, async ({ event, context }) => {
   context.ValuationHandler_PositionTrackerRemoved.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -44,7 +41,6 @@ indexer.onEvent({ contract: "ValuationHandler", event: "PositionTrackerRemoved" 
 indexer.onEvent({ contract: "ValuationHandler", event: "ShareValueUpdated" }, async ({ event, context }) => {
   context.ValuationHandler_ShareValueUpdated.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,

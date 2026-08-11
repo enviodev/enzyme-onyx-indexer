@@ -3,7 +3,6 @@ import { indexer } from "envio";
 indexer.onEvent({ contract: "LinearCreditDebtTrackerFactory", event: "ImplementationSet" }, async ({ event, context }) => {
   context.LinearCreditDebtTrackerFactory_ImplementationSet.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
@@ -20,7 +19,6 @@ indexer.contractRegister({ contract: "LinearCreditDebtTrackerFactory", event: "P
 indexer.onEvent({ contract: "LinearCreditDebtTrackerFactory", event: "ProxyDeployed" }, async ({ event, context }) => {
   context.LinearCreditDebtTrackerFactory_ProxyDeployed.set({
     id: `${event.chainId}_${event.block.number}_${event.logIndex}`,
-    chainId: event.chainId,
     blockNumber: event.block.number,
     blockTimestamp: BigInt(event.block.timestamp),
     txHash: event.transaction.hash,
